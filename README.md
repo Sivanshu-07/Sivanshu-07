@@ -16,7 +16,7 @@
 - 🌱 Currently exploring **Spring Security, System Design, AWS**, and sharpening my **DSA** skills.
 - 👯 Open to collaborating on **Java Backend and Spring Boot projects**.
 - 💬 Ask me about **Java, Spring Boot, REST APIs, JWT, MySQL, JPA/Hibernate, and DSA**.
-- 📧 Reach me at: [sivanshusinha.work@gmail.com](mailto:sivanshusinha.work@gmail.com)
+- 📧 Reach me at: [sivanshusinha07@gmail.com](mailto:sivanshusinha07@gmail.com)
 - ⚡ Fun fact: **I spend more time reading stack traces than watching Netflix.** ☕😂
 
 ---
