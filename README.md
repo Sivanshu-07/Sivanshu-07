@@ -23,7 +23,7 @@
 
 ## 📌 Featured Projects
 
-### 🍔 Food Ordering System Backend
+### 🍔 [Food Ordering System Backend](https://github.com/Sivanshu-07/Food-Ordering-System.git)
 - Designed and developed a secure, scalable food ordering backend using **Spring Boot**, **Spring Security**, and **JWT**.
 - Implemented role-based access control (RBAC), database persistence with **Hibernate/MySQL**, and integration testing for all endpoints.
 - Structured relational databases and backend APIs for scalable cart management and checkout.
